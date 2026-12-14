@@ -373,10 +373,10 @@ unsigned int DuckDbDatabase::getMoveMapForBoard(const BoardX& board, QMap<Move, 
             md.lastYear.update(avgYr, static_cast<size_t>(cnt - 2));
         }
 
-        moves.insert(m, md);
+                moves.insert(m, md);
         totalGames += static_cast<unsigned int>(cnt);
+    }
 
     duckdb_destroy_result(&res);
     return totalGames;
 }
-
