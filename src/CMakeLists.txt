@@ -15,11 +15,12 @@ target_include_directories(bitboard
     database
 )
 
-target_link_libraries(bitboard
-  PRIVATE
-    qt_config
-  PUBLIC
-    Qt6::Core
+target_link_libraries( bitboard
+    PRIVATE
+        qt_config
+    PUBLIC
+        Qt6::Core
+        Qt6::Core5Compat
 )
 
 if (cxx_std_11 IN_LIST CMAKE_CXX_COMPILE_FEATURES)
@@ -468,17 +469,19 @@ target_include_directories(gui
     gui
 )
 
-target_link_libraries(gui
-  PRIVATE
-    qt_config
-    eco
-    quazip
-    Qt6::PrintSupport
-    Qt6::Svg
-  PUBLIC
-    database
-    Qt6::Widgets
-    Qt6::Xml
+target_link_libraries( gui
+    PRIVATE
+        qt_config
+        eco
+        quazip
+        Qt6::PrintSupport
+        Qt6::Svg
+        Qt6::SvgWidgets
+        Qt6::OpenGLWidgets
+    PUBLIC
+        database
+        Qt6::Widgets
+        Qt6::Xml
 )
 
 if (ENABLE_SOUNDS)
