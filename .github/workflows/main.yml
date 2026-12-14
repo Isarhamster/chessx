@@ -17,12 +17,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Qt 5.15.2 and ZLIB
+      - name: Install Qt 6.8.1 and ZLIB
         shell: pwsh
         run: |
           pip install aqtinstall
-          aqt install-qt windows desktop 5.15.2 win64_msvc2019_64 -O C:\Qt
-          echo "C:\Qt\5.15.2\msvc2019_64\bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          aqt install-qt windows desktop 6.8.1 win64_msvc2022_64 -m qt5compat qtmultimedia qtspeech -O C:\Qt
+          echo "C:\Qt\6.8.1\msvc2022_64\bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
           C:\vcpkg\vcpkg.exe install zlib:x64-windows
 
       - name: Download DuckDB C API and aixchess extension
@@ -45,7 +45,7 @@ jobs:
       - name: Configure and Build ChessX
         shell: cmd
         run: |
-          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="C:\Qt\5.15.2\msvc2019_64" -DCMAKE_TOOLCHAIN_FILE="C:\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_CXX_FLAGS="/utf-8 /I%CD%\src\gui"
+          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="C:\Qt\6.8.1\msvc2022_64" -DCMAKE_TOOLCHAIN_FILE="C:\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_CXX_FLAGS="/utf-8 /I%CD%\src\gui"
           cmake --build build --config Release
 
       - name: Package Artifact
