@@ -55,6 +55,7 @@ jobs:
           Copy-Item build\chessx.exe dist\
           Copy-Item dep\duckdb\duckdb.dll dist\
           Copy-Item dep\duckdb\aixchess.duckdb_extension dist\
+          Copy-Item C:\vcpkg\installed\x64-windows\bin\libz.dll dist\
           windeployqt --release dist\chessx.exe
 
       - name: Upload Windows DuckDB Build
