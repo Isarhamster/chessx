@@ -45,8 +45,19 @@ jobs:
       - name: Configure and Build ChessX
         shell: cmd
         run: |
-          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="C:\Qt\6.8.1\msvc2022_64" -DCMAKE_TOOLCHAIN_FILE="C:\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows-static-md -DENABLE_TTS=OFF -DCMAKE_CXX_FLAGS="/DNOMINMAX /DFALSE=0 /DTRUE=1 /utf-8 /I%CD%\src\gui"
-          cmake --build build --config Release
+          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_PREFIX_PATH="C:\Qt\6.8.1\msvc2022_64" -DCMAKE_TOOLCHAIN_FILE="C:\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows-static-md -DENABLE_TTS=OFF -DCMAKE_CXX_FLAGS="/DNOMINMAX /DFALSE=0 /DTRUE=1 /utf-8 /I%CD%\src\gui"
+          cmake --build build --config RelWithDebInfo
+
+      - name: Package Artifact
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          Copy-Item build\chessx.exe dist\
+          Copy-Item build\chessx.pdb dist\
+          Copy-Item dep\duckdb\duckdb.dll dist\
+          Copy-Item dep\duckdb\aixchess.duckdb_extension dist\
+          windeployqt --release dist\chessx.exe
+
 
       - name: Package Artifact
         shell: pwsh
