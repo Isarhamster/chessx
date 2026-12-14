@@ -31,9 +31,9 @@ jobs:
           New-Item -ItemType Directory -Force -Path dep/duckdb | Out-Null
           $apiHost = "api." + "github" + ".com"
           $duckRelease = Invoke-RestMethod -Uri "https://$apiHost/repos/duckdb/duckdb/releases/latest"
-          $duckAsset = $duckRelease.assets | Where-Object { $_.name -eq "libduckdb-windows-amd64.zip" } | Select-Object -First 1
-          Invoke-WebRequest -Uri $duckAsset.browser_download_url -OutFile duckdb.zip
-          Expand-Archive -Path duckdb.zip -DestinationPath dep/duckdb -Force
+          $duckAsset = $duckRelease.assets | Where-Object { $_.name -eq "duckdb-shared-libs-windows-amd64.tar.gz" } | Select-Object -First 1
+          Invoke-WebRequest -Uri $duckAsset.browser_download_url -OutFile duckdb.tar.gz
+          tar -xzf duckdb.tar.gz -C dep/duckdb
           $aixApi = "https://$apiHost/repos/franciscoBSalgueiro/aix/releases/latest"
           $release = Invoke-RestMethod -Uri $aixApi
           $asset = $release.assets | Where-Object { $_.name -like "*-extension-windows_amd64.duckdb_extension" } | Select-Object -First 1
