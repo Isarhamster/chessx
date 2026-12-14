@@ -1,15 +1,15 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.16)
 
 set(CMAKE_OSX_DEPLOYMENT_TARGET 10.13)
 
 project(chessx LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-option(ENABLE_SOUNDS "Enable sounds (requires Qt5::Multimedia)" ON)
-option(ENABLE_TTS "Enable text-to-speech (requires Qt5::TextToSpeech)" ON)
+option(ENABLE_SOUNDS "Enable sounds (requires Qt6::Multimedia)" ON)
+option(ENABLE_TTS "Enable text-to-speech (requires Qt6::TextToSpeech)" ON)
 option(ENABLE_SCID_SUPPORT "Enable support for Scid database format (*.si4)" ON)
 
 add_subdirectory(dep)
@@ -23,7 +23,7 @@ target_compile_definitions(qt_config INTERFACE
 )
 
 set(REQUIRED_QT_COMPONENTS
-  Core Xml DBus Network OpenGL Svg PrintSupport Gui Widgets
+  Core Core5Compat Xml Network OpenGL OpenGLWidgets Svg SvgWidgets PrintSupport Gui Widgets
 )
 
 if (ENABLE_SOUNDS)
@@ -34,11 +34,10 @@ if (ENABLE_TTS)
   list(APPEND REQUIRED_QT_COMPONENTS TextToSpeech)
 endif()
 
-find_package(Qt5 REQUIRED
+find_package(Qt6 REQUIRED COMPONENTS
   LinguistTools
-  "${REQUIRED_QT_COMPONENTS}"
-  Test
-) 
+  ${REQUIRED_QT_COMPONENTS}
+)
 
 # TODO: enable warnings
 # CONFIG += warn_on
@@ -61,7 +60,7 @@ set_source_files_properties(${TRANSLATIONS_SRC_FILES}
   OUTPUT_LOCATION "${CMAKE_CURRENT_BINARY_DIR}/i18n"
 )
 
-qt5_add_translation(TRANSLATIONS_BIN_FILES ${TRANSLATIONS_SRC_FILES})
+qt6_add_translation(TRANSLATIONS_BIN_FILES ${TRANSLATIONS_SRC_FILES})
 
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
@@ -148,4 +147,3 @@ if (ENABLE_TESTING)
   enable_testing()
   add_subdirectory(tests/unittests)
 endif()
-
