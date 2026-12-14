@@ -29,16 +29,15 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path dep/duckdb | Out-Null
-          $gh = "https://github.com"
           $apiHost = "api." + "github" + ".com"
+          $duckRelease = Invoke-RestMethod -Uri "https://$apiHost/repos/duckdb/duckdb/releases/latest"
+          $duckAsset = $duckRelease.assets | Where-Object { $_.name -eq "libduckdb-windows-amd64.zip" } | Select-Object -First 1
+          Invoke-WebRequest -Uri $duckAsset.browser_download_url -OutFile duckdb.zip
+          Expand-Archive -Path duckdb.zip -DestinationPath dep/duckdb -Force
           $aixApi = "https://$apiHost/repos/franciscoBSalgueiro/aix/releases/latest"
           $release = Invoke-RestMethod -Uri $aixApi
           $asset = $release.assets | Where-Object { $_.name -like "*-extension-windows_amd64.duckdb_extension" } | Select-Object -First 1
           Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "dep/duckdb/aixchess.duckdb_extension"
-          $duckVer = ($asset.name -split '-extension-')[0]
-          $duckUrl = "$gh/duckdb/duckdb/releases/download/$duckVer/libduckdb-windows-amd64.zip"
-          Invoke-WebRequest -Uri $duckUrl -OutFile duckdb.zip
-          Expand-Archive -Path duckdb.zip -DestinationPath dep/duckdb -Force
 
       - name: Setup MSVC
         uses: ilammy/msvc-dev-cmd@v1
