@@ -349,20 +349,32 @@ unsigned int DuckDbDatabase::getMoveMapForBoard(const BoardX& board, QMap<Move, 
         md.san = san;
         md.localsan = san;
         md.move = m;
-        md.count = cnt;
-        md.result[WhiteWin] = w;
-        md.result[Draw] = d;
-        md.result[BlackWin] = b;
-        md.result[ResultUnknown] = qMax(0, cnt - w - d - b);
-        md.rating = elo;
-        md.dated = (cnt > 0 && avgYr > 0) ? 1 : 0;
-        md.year = avgYr;
-        md.firstYear = firstYr;
-        md.lastYear = lastYr;
+        md.results.update(WhiteWin, static_cast<size_t>(qMax(0, w)));
+        md.results.update(Draw, static_cast<size_t>(qMax(0, d)));
+        md.results.update(BlackWin, static_cast<size_t>(qMax(0, b)));
+        md.results.update(ResultUnknown, static_cast<size_t>(qMax(0, cnt - w - d - b)));
+        if (elo > 0)
+        {
+            md.rating.update(elo, static_cast<size_t>(qMax(1, cnt)));
+        }
+        if (firstYr > 0)
+        {
+            md.year.update(firstYr, 1);
+            md.lastYear.update(firstYr, 1);
+        }
+        if (lastYr > 0)
+        {
+            md.year.update(lastYr, 1);
+            md.lastYear.update(lastYr, 1);
+        }
+        if (avgYr > 0 && cnt > 2)
+        {
+            md.year.update(avgYr, static_cast<size_t>(cnt - 2));
+            md.lastYear.update(avgYr, static_cast<size_t>(cnt - 2));
+        }
 
         moves.insert(m, md);
         totalGames += static_cast<unsigned int>(cnt);
-    }
 
     duckdb_destroy_result(&res);
     return totalGames;
