@@ -307,3 +307,64 @@ unsigned int DuckDbDatabase::getMoveMapForBoard(const BoardX& board, QMap<Move, 
         "       SUM(CASE WHEN result = '0-1' THEN 1 ELSE 0 END) AS b, "
         "       CAST(AVG(NULLIF(avg_elo, 0)) AS INTEGER) AS elo, "
         "       CAST(MIN(yr) AS INTEGER) AS first_yr, "
+        "       CAST(MAX(yr) AS INTEGER) AS last_yr, "
+        "       CAST(AVG(yr) AS INTEGER) AS avg_yr "
+        "FROM matching "
+        "WHERE next_move IS NOT NULL AND next_move <> '' "
+        "GROUP BY next_move;")
+        .arg(sqlLiteral(fen));
+
+    duckdb_result res;
+    if (duckdb_query(m_conn, sql.toUtf8().constData(), &res) == DuckDBError)
+    {
+        duckdb_destroy_result(&res);
+        return 0;
+    }
+
+    unsigned int totalGames = 0;
+    idx_t rowCount = duckdb_row_count(&res);
+    for (idx_t r = 0; r < rowCount; ++r)
+    {
+        QString san = getStringCell(&res, 0, r);
+        if (san.isEmpty())
+        {
+            continue;
+        }
+        Move m = board.parseMove(san);
+        if (!m.isLegal())
+        {
+            continue;
+        }
+
+        int cnt = duckdb_value_is_null(&res, 1, r) ? 0 : duckdb_value_int32(&res, 1, r);
+        int w = duckdb_value_is_null(&res, 2, r) ? 0 : duckdb_value_int32(&res, 2, r);
+        int d = duckdb_value_is_null(&res, 3, r) ? 0 : duckdb_value_int32(&res, 3, r);
+        int b = duckdb_value_is_null(&res, 4, r) ? 0 : duckdb_value_int32(&res, 4, r);
+        int elo = duckdb_value_is_null(&res, 5, r) ? 0 : duckdb_value_int32(&res, 5, r);
+        int firstYr = duckdb_value_is_null(&res, 6, r) ? 0 : duckdb_value_int32(&res, 6, r);
+        int lastYr = duckdb_value_is_null(&res, 7, r) ? 0 : duckdb_value_int32(&res, 7, r);
+        int avgYr = duckdb_value_is_null(&res, 8, r) ? 0 : duckdb_value_int32(&res, 8, r);
+
+        MoveData md;
+        md.san = san;
+        md.localsan = san;
+        md.move = m;
+        md.count = cnt;
+        md.result[WhiteWin] = w;
+        md.result[Draw] = d;
+        md.result[BlackWin] = b;
+        md.result[ResultUnknown] = qMax(0, cnt - w - d - b);
+        md.rating = elo;
+        md.dated = (cnt > 0 && avgYr > 0) ? 1 : 0;
+        md.year = avgYr;
+        md.firstYear = firstYr;
+        md.lastYear = lastYr;
+
+        moves.insert(m, md);
+        totalGames += static_cast<unsigned int>(cnt);
+    }
+
+    duckdb_destroy_result(&res);
+    return totalGames;
+}
+
