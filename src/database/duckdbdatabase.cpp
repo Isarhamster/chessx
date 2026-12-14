@@ -2,10 +2,26 @@
 #include "duckdb.h"
 #include "tags.h"
 #include <QCoreApplication>
+#include <QDateTime>
 #include <QDir>
+#include <QDebug>
+#include <QFile>
 #include <QFileInfo>
+#include <QTextStream>
 
 namespace {
+void logDuckDbError(const QString& context, const QString& detail)
+{
+    QString logPath = QDir(QCoreApplication::applicationDirPath()).filePath("duckdb_error.log");
+    QFile f(logPath);
+    if (f.open(QIODevice::Append | QIODevice::Text))
+    {
+        QTextStream out(&f);
+        out << QDateTime::currentDateTime().toString(Qt::ISODate)
+            << " [" << context << "] " << detail << "\n";
+    }
+}
+
 QString sqlLiteral(const QString& value)
 {
     QString escaped = value;
@@ -67,14 +83,18 @@ bool DuckDbDatabase::open(const QString& filename, bool)
     duckdb_config config;
     if (duckdb_create_config(&config) == DuckDBError)
     {
+        logDuckDbError("open", "duckdb_create_config failed");
         return false;
     }
     duckdb_set_config(config, "access_mode", "READ_ONLY");
     duckdb_set_config(config, "allow_unsigned_extensions", "true");
 
     char* errorMsg = nullptr;
-    if (duckdb_open_ext(QDir::toNativeSeparators(filename).toUtf8().constData(), &m_db, config, &errorMsg) == DuckDBError)
+    QString nativeDbPath = QDir::toNativeSeparators(filename);
+    if (duckdb_open_ext(nativeDbPath.toUtf8().constData(), &m_db, config, &errorMsg) == DuckDBError)
     {
+        QString err = errorMsg ? QString::fromUtf8(errorMsg) : QStringLiteral("unknown open error");
+        logDuckDbError("open_ext", nativeDbPath + " -> " + err);
         if (errorMsg)
         {
             duckdb_free(errorMsg);
@@ -86,6 +106,7 @@ bool DuckDbDatabase::open(const QString& filename, bool)
 
     if (duckdb_connect(m_db, &m_conn) == DuckDBError)
     {
+        logDuckDbError("connect", "duckdb_connect failed");
         close();
         return false;
     }
@@ -100,15 +121,33 @@ bool DuckDbDatabase::open(const QString& filename, bool)
 
     if (QFileInfo::exists(extPath))
     {
-        QString loadSql = QString("LOAD %1;").arg(sqlLiteral(QDir::toNativeSeparators(extPath)));
+        QString nativeExt = QDir::toNativeSeparators(extPath);
+        QString loadSql = QString("LOAD %1;").arg(sqlLiteral(nativeExt));
         duckdb_result res;
         if (duckdb_query(m_conn, loadSql.toUtf8().constData(), &res) == DuckDBError)
         {
+            const char* err = duckdb_result_error(&res);
+            logDuckDbError("load_extension", nativeExt + " -> " + (err ? QString::fromUtf8(err) : QStringLiteral("unknown")));
             duckdb_destroy_result(&res);
-            close();
-            return false;
+
+            // Fallback: FORCE INSTALL then LOAD aixchess
+            QString installSql = QString("FORCE INSTALL %1; LOAD aixchess;").arg(sqlLiteral(nativeExt));
+            duckdb_result res2;
+            if (duckdb_query(m_conn, installSql.toUtf8().constData(), &res2) == DuckDBError)
+            {
+                const char* err2 = duckdb_result_error(&res2);
+                logDuckDbError("install_extension", err2 ? QString::fromUtf8(err2) : QStringLiteral("unknown"));
+            }
+            duckdb_destroy_result(&res2);
         }
-        duckdb_destroy_result(&res);
+        else
+        {
+            duckdb_destroy_result(&res);
+        }
+    }
+    else
+    {
+        logDuckDbError("extension_missing", "Could not find aixchess.duckdb_extension in " + appDir);
     }
 
     return true;
@@ -134,6 +173,8 @@ bool DuckDbDatabase::parseFile()
     duckdb_result res;
     if (duckdb_query(m_conn, sql, &res) == DuckDBError)
     {
+        const char* err = duckdb_result_error(&res);
+        logDuckDbError("parseFile", err ? QString::fromUtf8(err) : QStringLiteral("query failed"));
         duckdb_destroy_result(&res);
         return false;
     }
@@ -253,7 +294,7 @@ unsigned int DuckDbDatabase::getMoveMapForBoard(const BoardX& board, QMap<Move, 
     QString fen = board.toFen();
     QString sql = QString(
         "WITH matching AS ("
-        "  SELECT next_move_at_fen(movedata, %1, fen) AS next_move, "
+        "  SELECT next_move_at_fen(movedata, %1, COALESCE(fen, 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1')) AS next_move, "
         "         result, "
         "         (COALESCE(white_rating, 0) + COALESCE(black_rating, 0)) / 2 AS avg_elo, "
         "         EXTRACT(YEAR FROM utc_timestamp) AS yr "
@@ -266,70 +307,3 @@ unsigned int DuckDbDatabase::getMoveMapForBoard(const BoardX& board, QMap<Move, 
         "       SUM(CASE WHEN result = '0-1' THEN 1 ELSE 0 END) AS b, "
         "       CAST(AVG(NULLIF(avg_elo, 0)) AS INTEGER) AS elo, "
         "       CAST(MIN(yr) AS INTEGER) AS first_yr, "
-        "       CAST(MAX(yr) AS INTEGER) AS last_yr, "
-        "       CAST(AVG(yr) AS INTEGER) AS avg_yr "
-        "FROM matching "
-        "WHERE next_move IS NOT NULL "
-        "GROUP BY next_move "
-        "ORDER BY total DESC;")
-        .arg(sqlLiteral(fen));
-
-    duckdb_result res;
-    if (duckdb_query(m_conn, sql.toUtf8().constData(), &res) == DuckDBError)
-    {
-        duckdb_destroy_result(&res);
-        return 0;
-    }
-
-    unsigned int totalGames = 0;
-    idx_t rowCount = duckdb_row_count(&res);
-
-    for (idx_t r = 0; r < rowCount; ++r)
-    {
-        QString uci = getStringCell(&res, 0, r);
-        if (uci.isEmpty() || uci == "*")
-        {
-            continue;
-        }
-
-        Move m = board.parseMove(uci.toLatin1());
-        if (!m.isLegal() && !m.isNullMove())
-        {
-            continue;
-        }
-
-        int n = static_cast<int>(duckdb_value_int64(&res, 1, r));
-        int w = static_cast<int>(duckdb_value_int64(&res, 2, r));
-        int d = static_cast<int>(duckdb_value_int64(&res, 3, r));
-        int b = static_cast<int>(duckdb_value_int64(&res, 4, r));
-        int elo = duckdb_value_is_null(&res, 5, r) ? 0 : duckdb_value_int32(&res, 5, r);
-        int firstYr = duckdb_value_is_null(&res, 6, r) ? 0 : duckdb_value_int32(&res, 6, r);
-        int lastYr = duckdb_value_is_null(&res, 7, r) ? 0 : duckdb_value_int32(&res, 7, r);
-        int avgYr = duckdb_value_is_null(&res, 8, r) ? 0 : duckdb_value_int32(&res, 8, r);
-
-        totalGames += static_cast<unsigned int>(n);
-
-        MoveData md;
-        md.results.update(WhiteWin, w);
-        md.results.update(Draw, d);
-        md.results.update(BlackWin, b);
-        if (elo > 0)
-        {
-            md.rating.update(elo, n);
-        }
-        if (avgYr > 0)
-        {
-            md.year.update(avgYr, n);
-            if (firstYr > 0) md.year.update(firstYr, 0);
-            if (lastYr > 0) md.year.update(lastYr, 0);
-}
-        md.move = m;
-        md.san = board.moveToSan(m);
-        md.localsan = board.moveToSan(m, true);
-
-        moves.insert(m, md);
-    }
-
-    duckdb_destroy_result(&res);
-    return totalGames;
-}
