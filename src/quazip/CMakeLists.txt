@@ -41,11 +41,11 @@ target_include_directories(quazip
     .
 )
 
-target_link_libraries(quazip
-  PRIVATE
-    qt_config
-  PUBLIC
-    ZLIB::ZLIB
-    Qt6::Core
+target_link_libraries( quazip
+    PRIVATE
+        qt_config
+    PUBLIC
+        ZLIB::ZLIB
+        Qt6::Core
+        Qt6::Core5Compat
 )
-
