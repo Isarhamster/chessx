@@ -31,13 +31,14 @@ jobs:
           New-Item -ItemType Directory -Force -Path dep/duckdb | Out-Null
           $gh = "https://github.com"
           $apiHost = "api." + "github" + ".com"
-          $duckUrl = "$gh/duckdb/duckdb/releases/download/v1.2.1/libduckdb-windows-amd64.zip"
-          Invoke-WebRequest -Uri $duckUrl -OutFile duckdb.zip
-          Expand-Archive -Path duckdb.zip -DestinationPath dep/duckdb -Force
           $aixApi = "https://$apiHost/repos/franciscoBSalgueiro/aix/releases/latest"
           $release = Invoke-RestMethod -Uri $aixApi
           $asset = $release.assets | Where-Object { $_.name -like "*-extension-windows_amd64.duckdb_extension" } | Select-Object -First 1
           Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "dep/duckdb/aixchess.duckdb_extension"
+          $duckVer = ($asset.name -split '-extension-')[0]
+          $duckUrl = "$gh/duckdb/duckdb/releases/download/$duckVer/libduckdb-windows-amd64.zip"
+          Invoke-WebRequest -Uri $duckUrl -OutFile duckdb.zip
+          Expand-Archive -Path duckdb.zip -DestinationPath dep/duckdb -Force
 
       - name: Setup MSVC
         uses: ilammy/msvc-dev-cmd@v1
