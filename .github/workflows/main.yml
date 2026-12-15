@@ -29,10 +29,10 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path dep/duckdb | Out-Null
+          $gh = "https://github.com"
           $apiHost = "api." + "github" + ".com"
-          $duckRelease = Invoke-RestMethod -Uri "https://$apiHost/repos/duckdb/duckdb/releases/latest"
-          $duckAsset = $duckRelease.assets | Where-Object { $_.name -eq "duckdb-shared-libs-windows-amd64.tar.gz" } | Select-Object -First 1
-          Invoke-WebRequest -Uri $duckAsset.browser_download_url -OutFile duckdb.tar.gz
+          $duckUrl = "$gh/duckdb/duckdb/releases/download/v2.0.0/duckdb-shared-libs-windows-amd64.tar.gz"
+          Invoke-WebRequest -Uri $duckUrl -OutFile duckdb.tar.gz
           tar -xzf duckdb.tar.gz -C dep/duckdb
           $aixApi = "https://$apiHost/repos/franciscoBSalgueiro/aix/releases/latest"
           $release = Invoke-RestMethod -Uri $aixApi
