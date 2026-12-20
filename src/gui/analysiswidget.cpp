@@ -120,6 +120,8 @@ void AnalysisWidget::startEngine()
         connect(m_engine, SIGNAL(deactivated()), SLOT(engineDeactivated()));
         connect(m_engine, SIGNAL(analysisUpdated(Analysis)),
                 SLOT(showAnalysis(Analysis)));
+        connect(m_engine, SIGNAL(analysisText(QString)),
+                SLOT(showText(QString)));
         m_engine->setMoveTime(m_moveTime);
         m_engine->activate();
         QString key = QString("/") + objectName() + "/Engine";
@@ -321,6 +323,13 @@ void AnalysisWidget::setGameMode(bool gameMode)
     {
         updateBookMoves();
     }
+}
+
+void AnalysisWidget::showText(QString text)
+{
+    text.prepend("<i>");
+    text.append("</i>");
+    ui.variationText->append(text);
 }
 
 void AnalysisWidget::showAnalysis(Analysis analysis)

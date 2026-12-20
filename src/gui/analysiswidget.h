@@ -87,6 +87,7 @@ private slots:
     void slotSelectEngine();
     /** Displays given analysis received from an engine. */
     void showAnalysis(Analysis analysis);
+    void showText(QString text);
     /** The engine is now ready, as requested */
     void engineActivated();
     /** The engine is now deactivated */

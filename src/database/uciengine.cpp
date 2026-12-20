@@ -8,7 +8,6 @@
  *   (at your option) any later version.                                   *
  ***************************************************************************/
 
-#include "enginedata.h"
 #include "qt6compat.h"
 #include "uciengine.h"
 #include <QRegularExpression>
@@ -432,6 +431,12 @@ void UCIEngine::parseAnalysis(const QString& message)
                 // Work around bug in Stockfish
                 ok = false;
             }
+        }
+
+        if (name == "string")
+        {
+            QString text = info.section(' ', section + 1, -1, QString::SectionSkipEmpty);
+            sendText(text);
         }
 
         if(name == "pv")

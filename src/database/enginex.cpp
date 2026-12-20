@@ -241,6 +241,14 @@ void EngineX::sendAnalysis(const Analysis& analysis)
     }
 }
 
+void EngineX::sendText(const QString& text)
+{
+    if (s_allowEngineOutput)
+    {
+        emit analysisText(text);
+    }
+}
+
 bool EngineX::getSendHistory() const
 {
     return m_sendHistory;

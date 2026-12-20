@@ -109,6 +109,9 @@ signals:
     /** Fired when the engine has produced some analysis */
     void analysisUpdated(const Analysis& analysis);
 
+    /** Fired when the engine has produced some analysis */
+    void analysisText(const QString& text);
+
     /** Fired when a log item has been written to the log */
     void logUpdated();
 
@@ -134,6 +137,7 @@ protected:
 
     /** Sends an analysis signal */
     void sendAnalysis(const Analysis& analysis);
+    void sendText(const QString& text);
 
     int m_mpv;
     EngineParameter m_moveTime;
