@@ -10,7 +10,7 @@ greaterThan(QT_MAJOR_VERSION, 4) {
   QT += core gui widgets webenginewidgets webchannel
   QT += xml
   QT -= multimediawidgets
-  QT -= positioning
+
   # Comment out sound for Ubuntu with Qt5 if multimedia is not available (default in Ubuntu)
   CONFIG += sound
   # Comment out speech for Linux - there is a bug in Speech which will make ChessX crash (QTBUG-90626)
@@ -159,7 +159,8 @@ FORMS += \
   src/gui/helpbrowsershell.ui \
   src/gui/loadquery.ui \
   src/gui/openingtreewidget.ui \
-  src/gui/tagdetailwidget.ui
+  src/gui/tagdetailwidget.ui \
+  src/gui/videowidget.ui
 
 
 HEADERS += src/database/board.h \
@@ -339,6 +340,7 @@ HEADERS += src/database/board.h \
   src/gui/textedit.h \
   src/gui/toolmainwindow.h \
   src/gui/translatingslider.h \
+  src/gui/videowidget.h \
   src/quazip/JlCompress.h \
   src/quazip/crypt.h \
   src/quazip/ioapi.h \
@@ -514,6 +516,7 @@ SOURCES += \
   src/gui/textedit.cpp \
   src/gui/toolmainwindow.cpp \
   src/gui/translatingslider.cpp \
+  src/gui/videowidget.cpp \
   src/quazip/JlCompress.cpp \
   src/quazip/qioapi.cpp \
   src/quazip/quaadler32.cpp \

@@ -57,7 +57,9 @@
 #include "tournamentselectiondialog.h"
 #include "translatingslider.h"
 #include "version.h"
+#include "videowidget.h"
 
+#include <QtCore/qnamespace.h>
 #include <QtWidgets/qmainwindow.h>
 #include <time.h>
 
@@ -79,6 +81,8 @@
 #include <QTabBar>
 #include <QTimer>
 #include <QToolBar>
+#include <QWebEngineView>
+#include <QWebEngineHttpRequest>
 #include "qt6compat.h"
 
 class GameWidgetExtension : public IDockTitleBarExtension
@@ -446,6 +450,33 @@ MainWindow::MainWindow() : QMainWindow(),
     setupAnalysisWidget(analysisDock2, m_secondaryAnalysis);
     addDockWidget(Qt::LeftDockWidgetArea, analysisDock2);
 
+    /* Video Viewer */
+    DockWidgetEx* videoDock = new DockWidgetEx(tr("Video Viewer"), this);
+    videoDock->setObjectName("VideoDock");
+    videoDock->toggleViewAction()->setShortcut(Qt::CTRL | Qt::Key_V);
+    auto *videoview = new QWebEngineView(this);
+    videoDock->setWidget(videoview);
+    addDockWidget(Qt::LeftDockWidgetArea, videoDock);
+    m_menuView->addAction(videoDock->toggleViewAction());
+
+    QWebEngineHttpRequest request(
+        QUrl("https://www.youtube.com/embed/8o5UitW0bRM?si=v9FWGiNOBIzdNT7u"));
+
+    request.setHeader(
+        QByteArray("Referer"),
+        QByteArray("https://your-domain.example/"));
+
+    videoview->load(request);
+
+    DockWidgetEx* videoListDock = new DockWidgetEx(tr("Video List"), this);
+    videoListDock->setObjectName("VideoListDock");
+    videoListDock->toggleViewAction()->setShortcut(Qt::CTRL | Qt::SHIFT | Qt::Key_V);
+    auto *videoListview = new VideoWidget(this);
+    videoListDock->setWidget(videoListview);
+    addDockWidget(Qt::LeftDockWidgetArea, videoListDock);
+    m_menuView->addAction(videoListDock->toggleViewAction());
+
+    connect(videoListview, SIGNAL(playbackRequested(const QString&)), videoview, SLOT(setUrl(const QUrl&)));
     /* Randomize for legacy code (SCID, zip) - this does not work reliably depending on OS due to multithreading */
     srand(time(nullptr));
 

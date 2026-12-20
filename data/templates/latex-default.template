@@ -46,5 +46,5 @@ MarkupAnnotationInline=\begin{nochess}{\rm ,}\end{nochess}
 MarkupPreAnnotation=\begin{nochess}{\rm ,}\end{nochess}
 MarkupHeaderLine=, \\\\
 MarkupHeaderTagName=,
-MarkupHeaderTagValue=\\,\\
+MarkupHeaderTagValue= \\,\\
 MarkupMate=\,

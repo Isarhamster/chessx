@@ -4910,9 +4910,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="428"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="299"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="428"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="299"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1883"/>
         <location filename="../src/dialogs/preferences.cpp" line="516"/>
         <location filename="../src/generated/ui_preferences.h" line="1883"/>
@@ -5066,9 +5063,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1634"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1681"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1634"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1681"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1975"/>
         <location filename="../src/generated/ui_preferences.h" line="1975"/>
         <source>Use online tablebase servers</source>
@@ -5080,9 +5074,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="90"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="322"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="90"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="322"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1854"/>
         <location filename="../src/generated/ui_preferences.h" line="1854"/>
         <source>&amp;Colors:</source>
@@ -5090,9 +5081,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="183"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="160"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="183"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="160"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1859"/>
         <location filename="../src/generated/ui_preferences.h" line="1859"/>
         <source>Board &amp;style:</source>
@@ -5104,9 +5092,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="362"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="194"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="362"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="194"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1873"/>
         <location filename="../src/generated/ui_preferences.h" line="1873"/>
         <source>&amp;Draw frame between squares</source>
@@ -5114,9 +5099,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="80"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="184"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="80"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="184"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1853"/>
         <location filename="../src/generated/ui_preferences.h" line="1853"/>
         <source>&amp;Chess set:</source>
@@ -5124,9 +5106,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1035"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1082"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1035"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1082"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1947"/>
         <location filename="../src/generated/ui_preferences.h" line="1947"/>
         <source>Database</source>
@@ -5134,9 +5113,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1071"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1118"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1071"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1118"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1931"/>
         <location filename="../src/generated/ui_preferences.h" line="1931"/>
         <source>Commit Database after saving Game</source>
@@ -5145,9 +5121,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1118"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1165"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1118"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1165"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1935"/>
         <location filename="../src/generated/ui_preferences.h" line="1935"/>
         <source>Number of recent files:</source>
@@ -5155,9 +5128,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1160"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1207"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1160"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1207"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1937"/>
         <location filename="../src/generated/ui_preferences.h" line="1937"/>
         <source>Default Database Path:</source>
@@ -5165,9 +5135,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1102"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1149"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1102"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1149"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1934"/>
         <location filename="../src/generated/ui_preferences.h" line="1934"/>
         <source>Default path for storing files</source>
@@ -5175,9 +5142,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1363"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1410"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1363"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1410"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1953"/>
         <location filename="../src/generated/ui_preferences.h" line="1953"/>
         <source>Font with Chess Symbols (Unicode)</source>
@@ -5186,12 +5150,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1387"/>
         <location filename="../src/dialogs/preferences.ui" line="1478"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1434"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1525"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1387"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1478"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1434"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1525"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1955"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1963"/>
         <location filename="../src/generated/ui_preferences.h" line="1955"/>
@@ -5201,9 +5159,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="788"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="835"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="788"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="835"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1912"/>
         <location filename="../src/generated/ui_preferences.h" line="1912"/>
         <source>Colors:</source>
@@ -5211,9 +5166,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1641"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1688"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1641"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1688"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1976"/>
         <location filename="../src/generated/ui_preferences.h" line="1976"/>
         <source>Check for updates (at startup) and language packs</source>
@@ -5221,10 +5173,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="19"/>
-        <location filename="../src/dialogs/preferences_BACKUP_87666.ui" line="19"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="19"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="19"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="19"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1852"/>
         <location filename="../src/generated/ui_preferences.h" line="1852"/>
         <source>Preferences</source>
@@ -5232,9 +5180,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1298"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1345"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1298"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1345"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1970"/>
         <location filename="../src/generated/ui_preferences.h" line="1970"/>
         <source>Appearance</source>
@@ -5242,9 +5187,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1304"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1351"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1304"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1351"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1948"/>
         <location filename="../src/generated/ui_preferences.h" line="1948"/>
         <source>Fonts for notation</source>
@@ -5252,9 +5194,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1312"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1359"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1312"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1359"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1949"/>
         <location filename="../src/generated/ui_preferences.h" line="1949"/>
         <source>Texts</source>
@@ -5262,9 +5201,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1351"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1398"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1351"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1398"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1952"/>
         <location filename="../src/generated/ui_preferences.h" line="1952"/>
         <source>Moves</source>
@@ -5273,12 +5209,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="618"/>
         <location filename="../src/dialogs/preferences.ui" line="624"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="598"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="604"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="618"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="624"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="598"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="604"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1901"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1913"/>
         <location filename="../src/generated/ui_preferences.h" line="1901"/>
@@ -5288,9 +5218,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="74"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="74"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="74"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="74"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1889"/>
         <location filename="../src/generated/ui_preferences.h" line="1889"/>
         <source>Board</source>
@@ -5298,9 +5225,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="433"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="304"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="433"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="304"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1884"/>
         <location filename="../src/generated/ui_preferences.h" line="1884"/>
         <source>Arrow</source>
@@ -5308,9 +5232,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="237"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="365"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="237"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="365"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1862"/>
         <location filename="../src/generated/ui_preferences.h" line="1862"/>
         <source>On mouse over</source>
@@ -5318,9 +5239,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="243"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="371"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="243"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="371"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1863"/>
         <location filename="../src/generated/ui_preferences.h" line="1863"/>
         <source>Show guess</source>
@@ -5328,9 +5246,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="253"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="381"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="253"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="381"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1864"/>
         <location filename="../src/generated/ui_preferences.h" line="1864"/>
         <source>Right mouse button</source>
@@ -5338,9 +5253,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="260"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="388"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="260"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="388"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1865"/>
         <location filename="../src/generated/ui_preferences.h" line="1865"/>
         <source>Go back / remove one move</source>
@@ -5348,9 +5260,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="265"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="393"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="265"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="393"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1866"/>
         <location filename="../src/generated/ui_preferences.h" line="1866"/>
         <source>Next guess</source>
@@ -5358,9 +5267,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="270"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="398"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="270"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="398"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1867"/>
         <location filename="../src/generated/ui_preferences.h" line="1867"/>
         <source>Colorize square</source>
@@ -5368,25 +5274,17 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="632"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="612"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="632"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="612"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1902"/>
         <location filename="../src/generated/ui_preferences.h" line="1902"/>
         <source>Show Diagrams</source>
         <translation>Diagramme anzeigen</translation>
     </message>
     <message>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="619"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="619"/>
         <source>Column Style</source>
-        <translation>Hauptvariante in Spalten</translation>
+        <translation type="vanished">Hauptvariante in Spalten</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="639"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="626"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="639"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="626"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1903"/>
         <location filename="../src/generated/ui_preferences.h" line="1903"/>
         <source>Enable HTML comments</source>
@@ -5394,37 +5292,25 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="646"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="633"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="646"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="633"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1904"/>
         <location filename="../src/generated/ui_preferences.h" line="1904"/>
         <source>Hide special annotations</source>
         <translation>Verstecke spezielle Anmerkungen</translation>
     </message>
     <message>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="644"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="644"/>
         <source>Keep variations inline from level</source>
-        <translation>Varianten in Fliesstext ab Ebene</translation>
+        <translation type="vanished">Varianten in Fliesstext ab Ebene</translation>
     </message>
     <message>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="668"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="668"/>
         <source>Indent Comments</source>
-        <translation>Kommentare einrücken</translation>
+        <translation type="vanished">Kommentare einrücken</translation>
     </message>
     <message>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="687"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="687"/>
         <source>Only Mainline</source>
-        <translation>Nur Hauptvariante</translation>
+        <translation type="vanished">Nur Hauptvariante</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="657"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="704"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="657"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="704"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1905"/>
         <location filename="../src/generated/ui_preferences.h" line="1905"/>
         <source>Diagram Size</source>
@@ -5432,9 +5318,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="678"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="725"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="678"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="725"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1906"/>
         <location filename="../src/generated/ui_preferences.h" line="1906"/>
         <source>Pieces</source>
@@ -5454,19 +5337,6 @@ chessx.sourceforge.net</translation>
         <location filename="../src/dialogs/preferences.ui" line="1370"/>
         <location filename="../src/dialogs/preferences.ui" line="1709"/>
         <location filename="../src/dialogs/preferences.ui" line="1961"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1315"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1378"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1417"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1980"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1268"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1331"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1370"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1933"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1315"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1378"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1417"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1756"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2008"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1946"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1951"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1954"/>
@@ -5482,9 +5352,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="523"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="503"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="523"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="503"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1892"/>
         <location filename="../src/generated/ui_preferences.h" line="1892"/>
         <source>Automatic Analysis</source>
@@ -5496,9 +5363,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="550"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="530"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="550"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="530"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1896"/>
         <location filename="../src/generated/ui_preferences.h" line="1896"/>
         <source>Always annotate engine score</source>
@@ -5506,9 +5370,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="572"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="552"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="572"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="552"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1898"/>
         <location filename="../src/generated/ui_preferences.h" line="1898"/>
         <source>Marks auto-generated move</source>
@@ -5516,9 +5377,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="579"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="559"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="579"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="559"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1899"/>
         <location filename="../src/generated/ui_preferences.h" line="1899"/>
         <source>Blunder Check Limit (centi-pawn)</source>
@@ -5530,9 +5388,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="543"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="523"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="543"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="523"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1895"/>
         <location filename="../src/generated/ui_preferences.h" line="1895"/>
         <source>Mainline only</source>
@@ -5544,9 +5399,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="562"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="542"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="562"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="542"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1897"/>
         <location filename="../src/generated/ui_preferences.h" line="1897"/>
         <source>Add Annotation at end of line</source>
@@ -5554,9 +5406,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="810"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="857"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="810"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="857"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1926"/>
         <location filename="../src/generated/ui_preferences.h" line="1926"/>
         <source>Engines</source>
@@ -5564,9 +5413,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1017"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1064"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1017"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1064"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1924"/>
         <location filename="../src/generated/ui_preferences.h" line="1924"/>
         <source>Send History</source>
@@ -5574,9 +5420,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1415"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1462"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1415"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1462"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1956"/>
         <location filename="../src/generated/ui_preferences.h" line="1956"/>
         <source>Application</source>
@@ -5584,9 +5427,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1999"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2018"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1971"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2046"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2008"/>
         <location filename="../src/generated/ui_preferences.h" line="2008"/>
         <source>Number of plies to read ahead</source>
@@ -5594,9 +5434,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2027"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2046"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1999"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2074"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2009"/>
         <location filename="../src/generated/ui_preferences.h" line="2009"/>
         <source>No sounds</source>
@@ -5604,9 +5441,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2032"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2051"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2004"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2079"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2010"/>
         <location filename="../src/generated/ui_preferences.h" line="2010"/>
         <source>Indication sounds</source>
@@ -5614,9 +5448,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2037"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2056"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2009"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2084"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2011"/>
         <location filename="../src/generated/ui_preferences.h" line="2011"/>
         <source>Speak moves</source>
@@ -5624,9 +5455,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2055"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2074"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2027"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2102"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2014"/>
         <location filename="../src/generated/ui_preferences.h" line="2014"/>
         <source>Sound making moves</source>
@@ -5634,9 +5462,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2062"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2081"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2034"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2109"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2015"/>
         <location filename="../src/generated/ui_preferences.h" line="2015"/>
         <source>Sound while moving through games</source>
@@ -5644,9 +5469,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2045"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2064"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2017"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2092"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2013"/>
         <location filename="../src/generated/ui_preferences.h" line="2013"/>
         <source>Delay between moves [ms]</source>
@@ -5654,9 +5476,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2072"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2091"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2044"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2119"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2016"/>
         <location filename="../src/generated/ui_preferences.h" line="2016"/>
         <source>Volume</source>
@@ -5664,9 +5483,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2092"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2111"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2064"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2139"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2017"/>
         <location filename="../src/generated/ui_preferences.h" line="2017"/>
         <source>Portable Preferences</source>
@@ -5674,9 +5490,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="2098"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2117"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="2070"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2145"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2018"/>
         <location filename="../src/generated/ui_preferences.h" line="2018"/>
         <source>Save to application folder</source>
@@ -5684,9 +5497,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="379"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="312"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="379"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="312"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1875"/>
         <location filename="../src/generated/ui_preferences.h" line="1875"/>
         <source>Show move indicator</source>
@@ -5694,9 +5504,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="404"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="202"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="404"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="202"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1878"/>
         <location filename="../src/generated/ui_preferences.h" line="1878"/>
         <source>Automatic</source>
@@ -5704,11 +5511,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="409"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="207"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="682"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="409"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="207"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="682"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1879"/>
         <location filename="../src/generated/ui_preferences.h" line="1879"/>
         <source>Always</source>
@@ -5717,14 +5519,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="414"/>
         <location filename="../src/dialogs/preferences.ui" line="423"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="212"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="294"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="692"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="414"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="423"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="212"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="294"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="692"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1880"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1882"/>
         <location filename="../src/generated/ui_preferences.h" line="1880"/>
@@ -5734,9 +5528,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1421"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1468"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1421"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1468"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1957"/>
         <location filename="../src/generated/ui_preferences.h" line="1957"/>
         <source>Icons visible in menus</source>
@@ -5745,14 +5536,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1662"/>
         <location filename="../src/dialogs/preferences.ui" line="1790"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1720"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1766"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1809"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1673"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1719"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1762"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1709"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1837"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1978"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1991"/>
         <location filename="../src/generated/ui_preferences.h" line="1978"/>
@@ -5762,9 +5545,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1845"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1864"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1817"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1892"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1994"/>
         <location filename="../src/generated/ui_preferences.h" line="1994"/>
         <source>Localization</source>
@@ -5772,9 +5552,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1890"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1909"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1862"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1937"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1997"/>
         <location filename="../src/generated/ui_preferences.h" line="1997"/>
         <source>Load language file from Server:</source>
@@ -5782,9 +5559,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1900"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1919"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1872"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1947"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1998"/>
         <location filename="../src/generated/ui_preferences.h" line="1998"/>
         <source>Load!</source>
@@ -5792,9 +5566,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1438"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1485"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1438"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1485"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1959"/>
         <location filename="../src/generated/ui_preferences.h" line="1959"/>
         <source>Use vertical Tabs</source>
@@ -5802,9 +5573,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="109"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="226"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="109"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="226"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1855"/>
         <location filename="../src/generated/ui_preferences.h" line="1855"/>
         <source>Copy Images</source>
@@ -5812,9 +5580,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="145"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="262"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="145"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="262"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1857"/>
         <location filename="../src/generated/ui_preferences.h" line="1857"/>
         <source>Fixed Size</source>
@@ -5822,9 +5587,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="208"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="92"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="208"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="92"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1860"/>
         <location filename="../src/generated/ui_preferences.h" line="1860"/>
         <source>Always Scale</source>
@@ -5832,9 +5594,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="352"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="101"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="352"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="101"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1872"/>
         <location filename="../src/generated/ui_preferences.h" line="1872"/>
         <source>Turn board for player:</source>
@@ -5842,9 +5601,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="176"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="338"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="176"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="338"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1858"/>
         <location filename="../src/generated/ui_preferences.h" line="1858"/>
         <source>Enter a name or expression like &quot;Me|You&quot;</source>
@@ -5852,9 +5608,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1024"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1071"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1024"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1071"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1925"/>
         <location filename="../src/generated/ui_preferences.h" line="1925"/>
         <source>Log</source>
@@ -5862,9 +5615,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1202"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1249"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1202"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1249"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1940"/>
         <location filename="../src/generated/ui_preferences.h" line="1940"/>
         <source>Web Favorite</source>
@@ -5872,9 +5622,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1217"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1264"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1217"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1264"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1942"/>
         <location filename="../src/generated/ui_preferences.h" line="1942"/>
         <source>URL, use $1 for auto-incrementing number</source>
@@ -5882,9 +5629,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1220"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1267"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1220"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1267"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1944"/>
         <location filename="../src/generated/ui_preferences.h" line="1944"/>
         <source>Use $1 for auto-incrementing number</source>
@@ -5892,9 +5636,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1718"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1711"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1664"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1765"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1983"/>
         <location filename="../src/generated/ui_preferences.h" line="1983"/>
         <source>Log in as guest</source>
@@ -5903,12 +5644,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1675"/>
         <location filename="../src/dialogs/preferences.ui" line="1803"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1733"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1822"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1686"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1775"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1722"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1850"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1979"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1992"/>
         <location filename="../src/generated/ui_preferences.h" line="1979"/>
@@ -5918,9 +5653,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1695"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1704"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1657"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1742"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1980"/>
         <location filename="../src/generated/ui_preferences.h" line="1980"/>
         <source>Try to use Timeseal</source>
@@ -5928,9 +5660,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="536"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="516"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="536"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="516"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1894"/>
         <location filename="../src/generated/ui_preferences.h" line="1894"/>
         <source>Analyse backwards (forward only adds NAGs &apos;!&apos;,&apos;?&apos;&quot;)</source>
@@ -5938,9 +5667,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1431"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1478"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1431"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1478"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1958"/>
         <location filename="../src/generated/ui_preferences.h" line="1958"/>
         <source>Raise list of games after filtering</source>
@@ -5948,9 +5674,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1454"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1501"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1454"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1501"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1961"/>
         <location filename="../src/generated/ui_preferences.h" line="1961"/>
         <source>Dark Theme</source>
@@ -5958,9 +5681,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1469"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1516"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1469"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1516"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1962"/>
         <location filename="../src/generated/ui_preferences.h" line="1962"/>
         <source>Changing the theme requires restarting the application!</source>
@@ -5968,9 +5688,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1725"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1748"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1701"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1772"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1984"/>
         <location filename="../src/generated/ui_preferences.h" line="1984"/>
         <source>Show command line</source>
@@ -5978,9 +5695,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1839"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1858"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1811"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1886"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2019"/>
         <location filename="../src/generated/ui_preferences.h" line="2019"/>
         <source>App</source>
@@ -5988,9 +5702,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1611"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1658"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1611"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1658"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1971"/>
         <location filename="../src/generated/ui_preferences.h" line="1971"/>
         <source>Internet</source>
@@ -5998,7 +5709,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="480"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="480"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1887"/>
         <location filename="../src/generated/ui_preferences.h" line="1887"/>
         <source>Piece Animation Time</source>
@@ -6006,7 +5716,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="487"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="487"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1888"/>
         <location filename="../src/generated/ui_preferences.h" line="1888"/>
         <source>ms</source>
@@ -6014,9 +5723,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="691"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="738"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="691"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="738"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1908"/>
         <location filename="../src/generated/ui_preferences.h" line="1908"/>
         <source>Put the initials of the pieces here.</source>
@@ -6024,9 +5730,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="697"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="744"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="697"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="744"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1911"/>
         <location filename="../src/generated/ui_preferences.h" line="1911"/>
         <source>KQRBN</source>
@@ -6034,9 +5737,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1041"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1088"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1041"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1088"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1927"/>
         <location filename="../src/generated/ui_preferences.h" line="1927"/>
         <source>Local Databases</source>
@@ -6044,9 +5744,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1054"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1101"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1054"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1101"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1929"/>
         <location filename="../src/generated/ui_preferences.h" line="1929"/>
         <source>Preserve existing ECO Codes</source>
@@ -6054,9 +5751,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1078"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1125"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1078"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1125"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1932"/>
         <location filename="../src/generated/ui_preferences.h" line="1932"/>
         <source>Add source tag when merging files</source>
@@ -6064,9 +5758,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1085"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1132"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1085"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1132"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1933"/>
         <location filename="../src/generated/ui_preferences.h" line="1933"/>
         <source>PGN: Strict checking of move counter</source>
@@ -6074,9 +5765,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1180"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1227"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1180"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1227"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1939"/>
         <location filename="../src/generated/ui_preferences.h" line="1939"/>
         <source>Source tag name</source>
@@ -6084,9 +5772,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1245"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1292"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1245"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1292"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1945"/>
         <location filename="../src/generated/ui_preferences.h" line="1945"/>
         <source>Append to file</source>
@@ -6094,9 +5779,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1445"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1492"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1445"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1492"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1960"/>
         <location filename="../src/generated/ui_preferences.h" line="1960"/>
         <source>Show background image</source>
@@ -6104,9 +5786,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1505"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1552"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1505"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1552"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1964"/>
         <location filename="../src/generated/ui_preferences.h" line="1964"/>
         <source>Icon Size</source>
@@ -6114,9 +5793,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1528"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1575"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1528"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1575"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1965"/>
         <location filename="../src/generated/ui_preferences.h" line="1965"/>
         <source>Tiny</source>
@@ -6124,9 +5800,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1560"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1607"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1560"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1607"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1966"/>
         <location filename="../src/generated/ui_preferences.h" line="1966"/>
         <source>Huge</source>
@@ -6134,9 +5807,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1621"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1668"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1621"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1668"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1972"/>
         <location filename="../src/generated/ui_preferences.h" line="1972"/>
         <source>Nalimov-6</source>
@@ -6144,9 +5814,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1626"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1673"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1626"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1673"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1973"/>
         <location filename="../src/generated/ui_preferences.h" line="1973"/>
         <source>Syzygy-7</source>
@@ -6154,9 +5821,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1651"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1698"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1651"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1698"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1977"/>
         <location filename="../src/generated/ui_preferences.h" line="1977"/>
         <source>FICS</source>
@@ -6164,7 +5828,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1702"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1749"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1981"/>
         <location filename="../src/generated/ui_preferences.h" line="1981"/>
         <source>Path to timeseal executable</source>
@@ -6172,9 +5835,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1735"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1758"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1711"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1782"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1985"/>
         <location filename="../src/generated/ui_preferences.h" line="1985"/>
         <source>Lichess</source>
@@ -6182,7 +5842,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1743"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1790"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1986"/>
         <location filename="../src/generated/ui_preferences.h" line="1986"/>
         <source>User Name</source>
@@ -6190,9 +5849,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1760"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1779"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1732"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1807"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1988"/>
         <location filename="../src/generated/ui_preferences.h" line="1988"/>
         <source>Auth Token</source>
@@ -6201,10 +5857,6 @@ chessx.sourceforge.net</translation>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1753"/>
         <location filename="../src/dialogs/preferences.ui" line="1770"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1789"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1742"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1800"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1817"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1987"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1989"/>
         <location filename="../src/generated/ui_preferences.h" line="1987"/>
@@ -6214,9 +5866,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1813"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1832"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1785"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1860"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1993"/>
         <location filename="../src/generated/ui_preferences.h" line="1993"/>
         <source>not required</source>
@@ -6224,9 +5873,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1782"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1801"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1754"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1829"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1990"/>
         <location filename="../src/generated/ui_preferences.h" line="1990"/>
         <source>chess.com</source>
@@ -6234,9 +5880,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1853"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1872"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1825"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1900"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1995"/>
         <location filename="../src/generated/ui_preferences.h" line="1995"/>
         <source>Language</source>
@@ -6244,9 +5887,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1881"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1900"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1853"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1928"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1996"/>
         <location filename="../src/generated/ui_preferences.h" line="1996"/>
         <source>Changing the language requires restarting the application!</source>
@@ -6254,9 +5894,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1935"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1954"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1907"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1982"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2000"/>
         <location filename="../src/generated/ui_preferences.h" line="2000"/>
         <source>External Tools</source>
@@ -6264,9 +5901,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1941"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1960"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1913"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1988"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2001"/>
         <location filename="../src/generated/ui_preferences.h" line="2001"/>
         <source>Parameters</source>
@@ -6274,9 +5908,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1951"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1970"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1923"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1998"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2002"/>
         <location filename="../src/generated/ui_preferences.h" line="2002"/>
         <source>Path</source>
@@ -6284,9 +5915,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1971"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1990"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1943"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2018"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2005"/>
         <location filename="../src/generated/ui_preferences.h" line="2005"/>
         <source>Path and filename of external program</source>
@@ -6294,9 +5922,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1978"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1997"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1950"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2025"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2006"/>
         <location filename="../src/generated/ui_preferences.h" line="2006"/>
         <source>Command line, also $(InputPath), $(InputFile)</source>
@@ -6326,9 +5951,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="885"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="932"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="885"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="932"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1917"/>
         <location filename="../src/generated/ui_preferences.h" line="1917"/>
         <source>Name:</source>
@@ -6336,9 +5958,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="855"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="902"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="855"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="902"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1914"/>
         <location filename="../src/generated/ui_preferences.h" line="1914"/>
         <source>Command:</source>
@@ -6346,9 +5965,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="987"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1034"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="987"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1034"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1922"/>
         <location filename="../src/generated/ui_preferences.h" line="1922"/>
         <source>Options:</source>
@@ -6356,9 +5972,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="369"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="111"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="369"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="111"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1874"/>
         <location filename="../src/generated/ui_preferences.h" line="1874"/>
         <source>Highlight current move:</source>
@@ -6366,9 +5979,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="223"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="351"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="223"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="351"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1861"/>
         <location filename="../src/generated/ui_preferences.h" line="1861"/>
         <source>Mouse Behaviour</source>
@@ -6380,9 +5990,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="285"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="413"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="285"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="413"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1869"/>
         <location filename="../src/generated/ui_preferences.h" line="1869"/>
         <source>Wheel sensitivity</source>
@@ -6390,9 +5997,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="308"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="436"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="308"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="436"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1870"/>
         <location filename="../src/generated/ui_preferences.h" line="1870"/>
         <source>Fast</source>
@@ -6400,9 +6004,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="340"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="468"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="340"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="468"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1871"/>
         <location filename="../src/generated/ui_preferences.h" line="1871"/>
         <source>Slow</source>
@@ -6410,9 +6011,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="389"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="177"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="389"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="177"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1876"/>
         <location filename="../src/generated/ui_preferences.h" line="1876"/>
         <source>Draw Coordinates</source>
@@ -6424,9 +6022,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="121"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="238"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="121"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="238"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1856"/>
         <location filename="../src/generated/ui_preferences.h" line="1856"/>
         <source>Colored copies</source>
@@ -6434,9 +6029,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="396"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="170"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="396"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="170"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1877"/>
         <location filename="../src/generated/ui_preferences.h" line="1877"/>
         <source>No hints in training mode</source>
@@ -6444,9 +6036,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="501"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="481"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="501"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="481"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1900"/>
         <location filename="../src/generated/ui_preferences.h" line="1900"/>
         <source>Game</source>
@@ -6458,9 +6047,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="529"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="509"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="529"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="509"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1893"/>
         <location filename="../src/generated/ui_preferences.h" line="1893"/>
         <source>Automatically save game and continue with next</source>
@@ -6472,9 +6058,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="507"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="487"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="507"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="487"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1890"/>
         <location filename="../src/generated/ui_preferences.h" line="1890"/>
         <source>Automatic Promotion</source>
@@ -6482,9 +6065,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="513"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="493"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="513"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="493"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1891"/>
         <location filename="../src/generated/ui_preferences.h" line="1891"/>
         <source>Always queen a pawn</source>
@@ -6492,9 +6072,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="901"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="948"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="901"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="948"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1918"/>
         <location filename="../src/generated/ui_preferences.h" line="1918"/>
         <source>Path to executable</source>
@@ -6502,9 +6079,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="940"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="987"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="940"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="987"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1920"/>
         <location filename="../src/generated/ui_preferences.h" line="1920"/>
         <source>Path where engine is started - usually place of books</source>
@@ -6512,9 +6086,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="954"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1001"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="954"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1001"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1921"/>
         <location filename="../src/generated/ui_preferences.h" line="1921"/>
         <source>Directory:</source>
@@ -6522,9 +6093,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="927"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="974"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="927"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="974"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1919"/>
         <location filename="../src/generated/ui_preferences.h" line="1919"/>
         <source>Protocol:</source>
@@ -6532,9 +6100,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="997"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1044"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="997"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1044"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1923"/>
         <location filename="../src/generated/ui_preferences.h" line="1923"/>
         <source>Command Line Options</source>
@@ -6542,9 +6107,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="871"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="918"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="871"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="918"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1915"/>
         <location filename="../src/generated/ui_preferences.h" line="1915"/>
         <source>Options</source>
@@ -6552,9 +6114,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="878"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="925"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="878"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="925"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1916"/>
         <location filename="../src/generated/ui_preferences.h" line="1916"/>
         <source>Arbitrary name to identify engine </source>
@@ -6562,9 +6121,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1572"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1619"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1572"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1619"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1967"/>
         <location filename="../src/generated/ui_preferences.h" line="1967"/>
         <source>Additional PGN tags</source>
@@ -6572,9 +6128,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1581"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1628"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1581"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1628"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1969"/>
         <location filename="../src/generated/ui_preferences.h" line="1969"/>
         <source>Additional tags, separate with blanks</source>
@@ -6582,9 +6135,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1993"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="2012"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1965"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="2040"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="2007"/>
         <location filename="../src/generated/ui_preferences.h" line="2007"/>
         <source>Sound</source>
@@ -6611,9 +6161,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1047"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1094"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1047"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1094"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1928"/>
         <location filename="../src/generated/ui_preferences.h" line="1928"/>
         <source>Automatic classification with ECO Codes</source>
@@ -6621,9 +6168,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1064"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1111"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1064"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1111"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1930"/>
         <location filename="../src/generated/ui_preferences.h" line="1930"/>
         <source>Build index file</source>
@@ -6631,9 +6175,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1170"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1217"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1170"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1217"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1938"/>
         <location filename="../src/generated/ui_preferences.h" line="1938"/>
         <source>&amp;Edit PGN files smaller than:</source>
@@ -6641,9 +6182,6 @@ chessx.sourceforge.net</translation>
     </message>
     <message>
         <location filename="../src/dialogs/preferences.ui" line="1128"/>
-        <location filename="../src/dialogs/preferences_BASE_87666.ui" line="1175"/>
-        <location filename="../src/dialogs/preferences_LOCAL_87666.ui" line="1128"/>
-        <location filename="../src/dialogs/preferences_REMOTE_87666.ui" line="1175"/>
         <location filename="../build/Qt_6_11_2_for_macOS_Debug/src/generated/ui_preferences.h" line="1936"/>
         <location filename="../src/generated/ui_preferences.h" line="1936"/>
         <source> MB</source>
@@ -7314,188 +6852,188 @@ chessx.sourceforge.net</translation>
 <context>
     <name>TextEdit</name>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="163"/>
+        <location filename="../src/gui/textedit.cpp" line="164"/>
         <source>File Actions</source>
         <translation>Datei Aktionen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="166"/>
+        <location filename="../src/gui/textedit.cpp" line="167"/>
         <source>File</source>
         <translation>Datei</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="171"/>
+        <location filename="../src/gui/textedit.cpp" line="172"/>
         <source>New</source>
         <translation>Neu</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="178"/>
+        <location filename="../src/gui/textedit.cpp" line="179"/>
         <source>Open...</source>
         <translation>Öffnen...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="186"/>
+        <location filename="../src/gui/textedit.cpp" line="187"/>
         <source>Save</source>
         <translation>Speichern</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="192"/>
+        <location filename="../src/gui/textedit.cpp" line="193"/>
         <source>Save As...</source>
         <translation>Speichern unter...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="200"/>
+        <location filename="../src/gui/textedit.cpp" line="201"/>
         <source>Print...</source>
         <translation>Drucken...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="207"/>
+        <location filename="../src/gui/textedit.cpp" line="208"/>
         <source>Print Preview...</source>
         <translation>Druck Vorschau...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="212"/>
+        <location filename="../src/gui/textedit.cpp" line="213"/>
         <source>Export PDF...</source>
         <translation>PDF exportieren...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="227"/>
+        <location filename="../src/gui/textedit.cpp" line="228"/>
         <source>Edit Actions</source>
         <translation>Bearbeitungsaktionen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="230"/>
+        <location filename="../src/gui/textedit.cpp" line="231"/>
         <source>Edit</source>
         <translation>Ändern</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="234"/>
+        <location filename="../src/gui/textedit.cpp" line="235"/>
         <source>Undo</source>
         <translation>Zurücknehmen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="238"/>
+        <location filename="../src/gui/textedit.cpp" line="239"/>
         <source>Redo</source>
         <translation>Wiederherstellen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="244"/>
+        <location filename="../src/gui/textedit.cpp" line="245"/>
         <source>Cut</source>
         <translation>Ausschneiden</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="249"/>
+        <location filename="../src/gui/textedit.cpp" line="250"/>
         <source>Copy</source>
         <translation>Kopieren</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="254"/>
+        <location filename="../src/gui/textedit.cpp" line="255"/>
         <source>Paste</source>
         <translation>Einfügen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="265"/>
+        <location filename="../src/gui/textedit.cpp" line="266"/>
         <source>Pick board</source>
         <translation>Brett übernehmen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="275"/>
+        <location filename="../src/gui/textedit.cpp" line="276"/>
         <source>Format Actions</source>
         <translation>Formatierungsaktionen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="278"/>
+        <location filename="../src/gui/textedit.cpp" line="279"/>
         <source>Format</source>
         <translation>Format</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="281"/>
+        <location filename="../src/gui/textedit.cpp" line="282"/>
         <source>Bold</source>
         <translation>Fett</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="292"/>
+        <location filename="../src/gui/textedit.cpp" line="293"/>
         <source>Italic</source>
         <translation>Kursiv</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="303"/>
+        <location filename="../src/gui/textedit.cpp" line="304"/>
         <source>Underline</source>
         <translation>Unterstrichen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="317"/>
+        <location filename="../src/gui/textedit.cpp" line="318"/>
         <source>Resize</source>
         <translation>Grösse ändern</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="339"/>
-        <location filename="../src/gui/textedit.cpp" line="352"/>
+        <location filename="../src/gui/textedit.cpp" line="340"/>
+        <location filename="../src/gui/textedit.cpp" line="353"/>
         <source>Left</source>
         <translation>Links</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="341"/>
-        <location filename="../src/gui/textedit.cpp" line="350"/>
+        <location filename="../src/gui/textedit.cpp" line="342"/>
+        <location filename="../src/gui/textedit.cpp" line="351"/>
         <source>Center</source>
         <translation>Zentriert</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="343"/>
-        <location filename="../src/gui/textedit.cpp" line="348"/>
+        <location filename="../src/gui/textedit.cpp" line="344"/>
+        <location filename="../src/gui/textedit.cpp" line="349"/>
         <source>Right</source>
         <translation>Rechts</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="355"/>
+        <location filename="../src/gui/textedit.cpp" line="356"/>
         <source>Justify</source>
         <translation>Zentrieren</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="373"/>
+        <location filename="../src/gui/textedit.cpp" line="374"/>
         <source>Color...</source>
         <translation>Farbe...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="384"/>
+        <location filename="../src/gui/textedit.cpp" line="385"/>
         <source>Style Actions</source>
         <translation>Stilaktionen</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="459"/>
+        <location filename="../src/gui/textedit.cpp" line="460"/>
         <source>Application</source>
         <translation>Applikation</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="460"/>
+        <location filename="../src/gui/textedit.cpp" line="461"/>
         <source>The scratchpad has been modified.
 Do you want to save your changes?</source>
         <translation>Der Schmierzettel wurde verändert.
 Sollen die Änderungen gesichert werden?</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="481"/>
+        <location filename="../src/gui/textedit.cpp" line="482"/>
         <source>%1[*]</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="508"/>
+        <location filename="../src/gui/textedit.cpp" line="509"/>
         <source>Open File...</source>
         <translation>Datei öffnen...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="509"/>
-        <location filename="../src/gui/textedit.cpp" line="542"/>
+        <location filename="../src/gui/textedit.cpp" line="510"/>
+        <location filename="../src/gui/textedit.cpp" line="543"/>
         <source>ODF files (*.odt);;HTML-Files (*.htm *.html);;All Files (*)</source>
         <translation>ODF Dateien (*.odt);;HTML-Dateien (*.htm *.html);;Alle Dateien (*)</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="541"/>
+        <location filename="../src/gui/textedit.cpp" line="542"/>
         <source>Save as...</source>
         <translation>Speichern unter...</translation>
     </message>
     <message>
-        <location filename="../src/gui/textedit.cpp" line="571"/>
+        <location filename="../src/gui/textedit.cpp" line="572"/>
         <source>Print Document</source>
         <translation>Drucke Dokument</translation>
     </message>
