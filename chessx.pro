@@ -189,6 +189,7 @@ HEADERS += src/database/board.h \
   src/database/engineparameter.h \
   src/database/enginex.h \
   src/database/eventinfo.h \
+  src/database/fendatabase.h \
   src/database/ficsclient.h \
   src/database/ficsdatabase.h \
   src/database/filter.h \
@@ -374,6 +375,7 @@ SOURCES += \
   src/database/engineoptiondata.cpp \
   src/database/enginex.cpp \
   src/database/eventinfo.cpp \
+  src/database/fendatabase.cpp \
   src/database/ficsclient.cpp \
   src/database/ficsdatabase.cpp \
   src/database/filter.cpp \

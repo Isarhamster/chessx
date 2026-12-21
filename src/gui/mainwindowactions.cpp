@@ -124,6 +124,7 @@ void MainWindow::slotFileOpen()
 #ifdef USE_SCID
            << tr("Scid databases (*.si4)")
 #endif
+           << tr("FEN databases (*.fen)")
            << tr("Polyglot books (*.bin)")
            << tr("Arena books (*.abk)")
            << tr("Chessbase books (*.ctg)")

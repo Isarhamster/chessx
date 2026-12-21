@@ -13,6 +13,7 @@
 #include "arenabook.h"
 #include "ctgdatabase.h"
 #include "databaseinfo.h"
+#include "fendatabase.h"
 #include "ficsdatabase.h"
 #include "filter.h"
 #include "gamex.h"
@@ -73,6 +74,10 @@ DatabaseInfo::DatabaseInfo(QUndoGroup* undoGroup, const QString& fname): m_filte
     else if (IsPolyglotBook())
     {
         m_database = new PolyglotDatabase;
+    }
+    else if (IsFENDatabase())
+    {
+        m_database = new FENDatabase;
     }
     else if (IsArenaBook())
     {
@@ -449,6 +454,11 @@ bool DatabaseInfo::IsArenaBook() const
     return IsArenaBook(m_filename);
 }
 
+bool DatabaseInfo::IsFENDatabase() const
+{
+    return IsFENDatabase(m_filename);
+}
+
 bool DatabaseInfo::IsBook() const
 {
     return IsBook(m_filename);
@@ -464,6 +474,12 @@ bool DatabaseInfo::IsBook() const
 {
     QFileInfo fi(s);
     return (fi.suffix().toLower() == "ctg");
+}
+
+/* static */ bool DatabaseInfo::IsFENDatabase(QString s)
+{
+    QFileInfo fi(s);
+    return (fi.suffix().toLower() == "fen");
 }
 
 /* static */ bool DatabaseInfo::IsArenaBook(QString s)
@@ -508,6 +524,7 @@ bool DatabaseInfo::IsBook() const
     QString suffix = fi.suffix().toLower();
 
     return ((suffix == "pgn") ||
+            (suffix == "fen") ||
             (suffix == "si4") ||
             (suffix == "bin") ||
             (suffix == "abk") ||

@@ -100,15 +100,15 @@ public:
     bool isScidDb() const;
     bool IsFicsDB() const;
     bool IsChessbaseBook() const;
+    bool IsFENDatabase() const;
     bool IsPolyglotBook() const;
     bool IsArenaBook() const;
     bool IsBook() const;
 
-
-
     static bool IsPolyglotBook(QString name);
     static bool IsChessbaseBook(QString s);
     static bool IsArenaBook(QString name);
+    static bool IsFENDatabase(QString name);
     static bool IsOnlineBook(QString name);
     static bool IsBook(QString name);
 

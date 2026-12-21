@@ -65,6 +65,10 @@ public:
         {
             return "Chessbase Book";
         }
+        if (m_name.endsWith(".fen", Qt::CaseInsensitive))
+        {
+            return "FEN Database";
+        }
         if (m_name.endsWith(".abk", Qt::CaseInsensitive))
         {
             return "Arena Book";
